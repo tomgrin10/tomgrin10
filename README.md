@@ -8,7 +8,7 @@ I build [plugins](https://paseo.sh/plugins/tomgrin10) for [Paseo](https://paseo.
 
 <p><a href="https://github.com/tomgrin10/paseo-defer"><img src="icons/defer.svg" width="64" height="64" align="left" alt=""><b>Defer</b></a><br>Send a message later: at a set time, or when usage resets.<br clear="left"></p>
 
-<p><a href="https://github.com/tomgrin10/send-to-paseo"><img src="icons/send-to-paseo.png" width="64" height="64" align="left" alt=""><b>Send to Paseo</b></a><br>Start an agent on the pull request you're looking at.<br clear="left"></p>
+<p><a href="https://github.com/tomgrin10/send-to-paseo"><img src="icons/send-to-paseo.svg" width="64" height="64" align="left" alt=""><b>Send to Paseo</b></a><br>Start an agent on the pull request you're looking at.<br clear="left"></p>
 
 <p><a href="https://github.com/tomgrin10/paseo-switcher"><img src="icons/switcher.svg" width="64" height="64" align="left" alt=""><b>Switcher</b></a><br>Back and forward through every workspace you visited.<br clear="left"></p>
 
